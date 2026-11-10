@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+*.docx
+.env
+.env.*
+results
+.lighthouseci
+analysis/.venv
+tickets

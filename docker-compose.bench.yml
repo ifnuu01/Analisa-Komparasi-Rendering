@@ -1,0 +1,94 @@
+# ================================================================
+# MODE BENCHMARK — lingkungan uji sesuai Bab 3.4 (Gambar 3.3).
+# Total batas cgroups = 2 vCPU & 4 GB RAM:
+#   - app (Next.js, next build + next start) : 1,5 vCPU & 2,5 GB
+#   - db  (PostgreSQL 16)                    : 0,5 vCPU & 1,5 GB
+# Keduanya berkomunikasi lewat satu Docker Bridge Network internal.
+#
+# Urutan pertama kali (jalankan di perangkat peladen target):
+#   docker compose -f docker-compose.bench.yml up -d db
+#   docker compose -f docker-compose.bench.yml run --rm seed
+#   docker compose -f docker-compose.bench.yml build app   # next build butuh DB (ISR 10.000 halaman)
+#   docker compose -f docker-compose.bench.yml up -d app
+#
+# Restart sebelum setiap rangkaian uji:
+#   docker compose -f docker-compose.bench.yml restart app db
+# ================================================================
+name: portal-bench
+
+x-db-env: &db-env
+  POSTGRES_USER: portal
+  POSTGRES_PASSWORD: portal
+  POSTGRES_DB: portal
+
+services:
+  db:
+    image: postgres:16
+    container_name: portal-bench-db
+    environment: *db-env
+    # Port dipublikasikan agar proses `next build` (yang memakai jaringan host)
+    # dapat membaca data untuk generateStaticParams.
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata-bench:/var/lib/postgresql/data
+    networks: [benchnet]
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 1536M
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal -d portal"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    container_name: portal-bench-app
+    build:
+      context: .
+      network: host
+      args:
+        BUILD_DATABASE_URL: ${BUILD_DATABASE_URL:-postgresql://portal:portal@127.0.0.1:5433/portal}
+    environment:
+      DATABASE_URL: postgresql://portal:portal@db:5432/portal
+      PG_POOL_MAX: "10"
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    networks: [benchnet]
+    depends_on:
+      db:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "1.5"
+          memory: 2560M
+
+  # Utilitas satu kali (tidak dibatasi): skema + seed 10.060 baris.
+  seed:
+    profiles: [tools]
+    build:
+      context: .
+      target: deps
+    working_dir: /app
+    command: ["npx", "tsx", "scripts/seed.ts"]
+    environment:
+      DATABASE_URL: postgresql://portal:portal@db:5432/portal
+    volumes:
+      - ./scripts:/app/scripts:ro
+      - ./db:/app/db:ro
+      - ./load-test:/app/load-test
+    networks: [benchnet]
+    depends_on:
+      db:
+        condition: service_healthy
+
+networks:
+  benchnet:
+    driver: bridge
+
+volumes:
+  pgdata-bench:

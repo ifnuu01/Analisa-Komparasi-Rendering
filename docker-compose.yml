@@ -1,0 +1,32 @@
+# ================================================================
+# MODE DEVELOPMENT — hanya PostgreSQL, TANPA batasan sumber daya.
+# Aplikasi Next.js dijalankan langsung di laptop: `npm run dev`.
+#
+#   docker compose up -d        # nyalakan database
+#   npm run db:seed             # isi 10.060 baris data sintetis
+#   npm run dev                 # http://localhost:3000
+#
+# Untuk pengujian (build produksi + batas 2 vCPU / 4 GB) gunakan
+# docker-compose.bench.yml.
+# ================================================================
+name: portal-dev
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: portal
+      POSTGRES_PASSWORD: portal
+      POSTGRES_DB: portal
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata-dev:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal -d portal"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata-dev:
