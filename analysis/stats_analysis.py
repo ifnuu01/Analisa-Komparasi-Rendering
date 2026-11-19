@@ -1,12 +1,14 @@
 """
-Analisis statistik komparasi CSR vs SSR vs ISR (Bab 3.1 & 3.4).
+Analisis statistik komparasi CSR, SSR, dan ISR (Subbab 3.6, Tabel 3.4).
 
 Alur per metrik:
   1. Statistik deskriptif (median sebagai ringkasan utama).
   2. Uji asumsi: Shapiro-Wilk (normalitas, per kelompok) dan Levene (homogenitas varians).
   3. Kedua asumsi terpenuhi (p >= 0,05)  -> One-Way ANOVA, post-hoc Tukey HSD.
      Salah satu tidak terpenuhi (p < 0,05) -> Kruskal-Wallis, post-hoc Dunn.
-  4. Post-hoc hanya dijalankan bila uji utama signifikan (p < 0,05).
+  4. H0 ditolak bila p uji utama < 0,05; post-hoc hanya dijalankan bila H0 ditolak.
+  Metrik yang nilainya sama di semua pengulangan (mis. error rate 0%) hanya
+  disajikan deskriptif.
 
 Masukan (dihasilkan oleh skrip Node):
   results/summary/lighthouse_runs.csv   (n = 30 per rute)  -> rumusan masalah 1
@@ -109,7 +111,7 @@ def analyse_metric(df: pd.DataFrame, metric: str, label: str, scope: str, p_adju
 
     all_values = np.concatenate(list(groups.values()))
     if np.ptp(all_values) == 0:
-        row["note"] = "seluruh nilai identik - tidak ada perbedaan untuk diuji"
+        row["note"] = "seluruh nilai sama, disajikan deskriptif"
         row["test"] = "-"
         return row
 
@@ -162,7 +164,7 @@ def analyse_metric(df: pd.DataFrame, metric: str, label: str, scope: str, p_adju
 
 def markdown_table(results: list[dict]) -> str:
     lines = [
-        "| Metrik | Median CSR | Median SSR | Median ISR | Normal? | Homogen? | Uji | Statistik | p | Signifikan | Post-hoc (p) |",
+        "| Metrik | Median CSR | Median SSR | Median ISR | Normal? | Homogen? | Uji | Statistik | p | H0 ditolak? | Post-hoc (p) |",
         "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for r in results:

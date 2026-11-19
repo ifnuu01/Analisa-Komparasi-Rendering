@@ -1,11 +1,8 @@
-/**
- * Pengisian data sintetis (Bab 3.2): 50 authors + 10 categories + 10.000 articles
- * = 10.060 baris, dibangkitkan dengan @faker-js/faker memakai seed tetap
- * sehingga data identik setiap kali dijalankan ulang.
- *
- * Pemakaian:  npm run db:seed
- * Keluaran tambahan: load-test/k6/slugs.json (daftar slug untuk skrip k6).
- */
+// Mengisi 10.060 baris data sintetis (50 penulis, 10 kategori, 10.000 artikel)
+// dengan faker ber-seed tetap, jadi hasilnya selalu sama (Bab 3.2). Daftar slug
+// juga ditulis ke load-test/k6/slugs.json untuk k6.
+//
+// Pemakaian: npm run db:seed
 import "dotenv/config";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -15,7 +12,8 @@ import { Client } from "pg";
 const FAKER_SEED = 2026;
 const TOTAL_AUTHORS = 50;
 const TOTAL_ARTICLES = 10_000;
-const ARTICLE_IMAGE_COUNT = 24; // public/images/articles/article-01..24.jpg
+// Foto per kategori: public/images/articles/<slug-kategori>-<1..3>.jpg
+const IMAGES_PER_CATEGORY = 3;
 const BATCH_SIZE = 500;
 const ROOT = join(__dirname, "..");
 
@@ -125,6 +123,16 @@ const KALIMAT = [
 
 const BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
 
+// faker id_ID kadang menghasilkan nama dengan kata kembar ("Gadis Gadis
+// Hassanah"), jadi kata yang berulang dibuang.
+function fullName(): string {
+  return faker.person
+    .fullName()
+    .split(" ")
+    .filter((word, i, words) => word !== words[i - 1])
+    .join(" ");
+}
+
 type Ctx = { instansi: string; objek: string; lokasi: string; pejabat: string };
 
 function fill(template: string, ctx: Ctx): string {
@@ -158,7 +166,7 @@ function buildArticle(index: number, categoryName: string) {
     instansi: faker.helpers.arrayElement(INSTANSI),
     objek: faker.helpers.arrayElement(OBJEK_PER_KATEGORI[categoryName]),
     lokasi: faker.helpers.arrayElement(LOKASI),
-    pejabat: faker.person.fullName(),
+    pejabat: fullName(),
   };
   const title = `${ctx.instansi} ${faker.helpers.arrayElement(KATA_KERJA)} ${ctx.objek} di ${ctx.lokasi}`;
   const slug = `${slugify(title)}-${index + 1}`;
@@ -176,14 +184,15 @@ function buildArticle(index: number, categoryName: string) {
 
   const createdAt = faker.date.between({ from: "2024-01-01T00:00:00Z", to: "2026-10-31T23:59:59Z" });
   const updatedAt = new Date(createdAt.getTime() + faker.number.int({ min: 0, max: 14 * 24 * 3600 }) * 1000);
-  const imageNo = String(faker.number.int({ min: 1, max: ARTICLE_IMAGE_COUNT })).padStart(2, "0");
+  // Tetap satu panggilan faker supaya urutan acak (judul, slug, isi) tidak berubah.
+  const imageNo = faker.number.int({ min: 1, max: IMAGES_PER_CATEGORY });
 
   return {
     title,
     slug,
     excerpt,
     content,
-    imageUrl: `/images/articles/article-${imageNo}.jpg`,
+    imageUrl: `/images/articles/${slugify(categoryName)}-${imageNo}.jpg`,
     createdAt,
     updatedAt,
   };
@@ -213,7 +222,7 @@ async function main() {
     await insertBatch(client, "categories", ["category_id", "category_name"], categories.map((c) => [c.id, c.name]));
 
     const authors = Array.from({ length: TOTAL_AUTHORS }, (_, i) => {
-      const name = faker.person.fullName();
+      const name = fullName();
       const no = String(i + 1).padStart(2, "0");
       return {
         id: faker.string.uuid(),

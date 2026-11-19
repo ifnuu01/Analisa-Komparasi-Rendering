@@ -6,13 +6,9 @@ import { ArticleSkeleton } from "@/components/ArticleSkeleton";
 import { ArticleView } from "@/components/ArticleView";
 import type { ArticleDetail } from "@/lib/types";
 
-/**
- * CLIENT-SIDE RENDERING (CSR)
- * Peladen hanya mengirim kerangka halaman berstatus loading tanpa data artikel.
- * Setelah bundel JavaScript diunduh dan halaman dihidrasi, peramban mengambil
- * data melalui useEffect ke Route Handler /api/artikel/[slug], lalu merender
- * ArticleView (komponen yang sama dengan /ssr dan /isr).
- */
+// CSR: peladen hanya mengirim kerangka loading. Setelah hidrasi, peramban
+// mengambil data dari /api/artikel/[slug] lalu merender ArticleView, komponen
+// yang sama dengan /ssr dan /isr.
 type State =
   | { status: "loading" }
   | { status: "ready"; article: ArticleDetail }

@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "db:up": "docker compose up -d",
     "db:seed": "tsx scripts/seed.ts",
-    "images:generate": "tsx scripts/generate-images.ts",
+    "images:fetch": "tsx scripts/fetch-images.ts",
+    "images:avatars": "tsx scripts/generate-avatars.ts",
     "lh:run": "node lighthouse/run-lighthouse.mjs",
     "lh:extract": "node lighthouse/extract-lighthouse.mjs",
     "k6:summarize": "node load-test/summarize-k6.mjs"

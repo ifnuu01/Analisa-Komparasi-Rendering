@@ -2,13 +2,10 @@ import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/ArticleView";
 import { getAllSlugs, getArticleBySlug } from "@/lib/articles";
 
-/**
- * INCREMENTAL STATIC REGENERATION (ISR)
- * - Seluruh 10.000 halaman dibuat saat `next build` via generateStaticParams.
- * - Disajikan dari cache peladen; setelah 60 detik permintaan berikutnya
- *   tetap menerima versi lama (STALE) sementara regenerasi berjalan di latar.
- * - Status cache terlihat pada header `x-nextjs-cache` (HIT/STALE/MISS).
- */
+// ISR: 10.000 halaman dibuat saat build lewat generateStaticParams, lalu
+// disajikan dari cache. Lewat 60 detik, pengunjung berikutnya masih dapat versi
+// lama (STALE) sambil halaman dibuat ulang di latar. Statusnya bisa dilihat di
+// header x-nextjs-cache.
 export const revalidate = 60;
 export const dynamicParams = true;
 

@@ -1,9 +1,6 @@
-/**
- * Isi artikel disimpan sebagai TEXT dengan format sederhana:
- * paragraf dipisah baris kosong, subjudul diawali "## ".
- * Parser murni (tanpa dependensi) agar dipakai identik oleh
- * Server Component (SSR/ISR) dan Client Component (CSR).
- */
+// Isi artikel berupa teks biasa: paragraf dipisah baris kosong, subjudul
+// diawali "## ". Parser ini tanpa dependensi supaya bisa dipakai di server
+// (SSR/ISR) maupun di peramban (CSR).
 export type ContentBlock =
   | { type: "heading"; id: string; text: string }
   | { type: "paragraph"; text: string };

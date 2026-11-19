@@ -24,8 +24,7 @@ export type ArticleSummary = {
 
 export type CategoryWithCount = { id: string; name: string; total: number };
 
-export const RENDER_MODES = ["csr", "ssr", "isr"] as const;
-export type RenderMode = (typeof RENDER_MODES)[number];
+export type RenderMode = "csr" | "ssr" | "isr";
 
 export const RENDER_MODE_LABEL: Record<RenderMode, string> = {
   csr: "Client-Side Rendering",

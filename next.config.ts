@@ -1,15 +1,8 @@
 import type { NextConfig } from "next";
 
-/**
- * Konfigurasi sengaja dibuat minimal agar ketiga rute (/csr, /ssr, /isr)
- * diuji dengan pengaturan yang identik.
- *
- * - cacheComponents TIDAK diaktifkan (sesuai Bab III): ISR memakai model
- *   `export const revalidate` + `generateStaticParams`, SSR memakai
- *   `export const dynamic = "force-dynamic"`.
- * - Gambar dioptimasi oleh next/image (sharp) dan hanya dari folder lokal
- *   /images/** karena jaringan uji tidak terhubung ke internet.
- */
+// Konfigurasi dibuat seminimal mungkin supaya ketiga rute diuji dengan
+// pengaturan yang sama. cacheComponents sengaja tidak diaktifkan (Bab III).
+// Gambar hanya dari /images karena jaringan uji tidak terhubung internet.
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {

@@ -2,15 +2,9 @@ import "server-only";
 import { getPool } from "./db";
 import type { ArticleDetail, ArticleSummary, CategoryWithCount } from "./types";
 
-/**
- * Kueri halaman detail artikel — IDENTIK untuk ketiga arsitektur:
- * - CSR : dipanggil oleh Route Handler /api/artikel/[slug]
- * - SSR : dipanggil Server Component setiap permintaan
- * - ISR : dipanggil Server Component saat build & regenerasi latar belakang
- *
- * Pencarian memakai indeks unik pada kolom slug lalu multi-table JOIN
- * ke authors dan categories (Bab 3.3).
- */
+// Kueri detail artikel, sama persis untuk ketiga rute. CSR memanggilnya dari
+// /api/artikel/[slug], SSR pada tiap permintaan, ISR saat build dan regenerasi.
+// Cari lewat indeks unik slug, lalu JOIN ke authors dan categories (Bab 3.3).
 const ARTICLE_DETAIL_SQL = `
   SELECT
     a.article_id,
@@ -75,7 +69,7 @@ export async function getArticleBySlug(slug: string): Promise<ArticleDetail | nu
   return toArticleDetail(row);
 }
 
-/** Seluruh slug untuk generateStaticParams pada rute /isr (10.000 halaman). */
+// Semua slug, untuk generateStaticParams di /isr.
 export async function getAllSlugs(): Promise<string[]> {
   const { rows } = await getPool().query<{ slug: string }>(
     "SELECT slug FROM articles ORDER BY created_at DESC",
@@ -94,7 +88,7 @@ type ArticleSummaryRow = {
   category_name: string;
 };
 
-/** Daftar artikel terbaru untuk Halaman Beranda (bukan objek pengujian). */
+// Artikel terbaru untuk Beranda (bukan objek uji).
 export async function getLatestArticles(limit: number): Promise<ArticleSummary[]> {
   const { rows } = await getPool().query<ArticleSummaryRow>(
     `SELECT a.article_id, a.title, a.slug, a.excerpt, a.image_url, a.created_at,

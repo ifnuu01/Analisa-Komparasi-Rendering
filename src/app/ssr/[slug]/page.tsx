@@ -2,12 +2,9 @@ import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/ArticleView";
 import { getArticleBySlug } from "@/lib/articles";
 
-/**
- * SERVER-SIDE RENDERING (SSR)
- * Dynamic Rendering: HTML dibuat di peladen pada SETIAP permintaan tanpa cache.
- * Tidak memakai loading.tsx maupun Suspense, sehingga respons dikirim utuh
- * setelah kueri selesai (TTFB tidak dipengaruhi streaming) — Bab 3.4.
- */
+// SSR: HTML dibuat ulang di peladen pada tiap permintaan, tanpa cache.
+// Sengaja tanpa loading.tsx/Suspense supaya respons dikirim utuh setelah
+// kueri selesai, jadi TTFB tidak terpengaruh streaming (Bab 3.4).
 export const dynamic = "force-dynamic";
 
 export default async function SsrArticlePage({ params }: PageProps<"/ssr/[slug]">) {

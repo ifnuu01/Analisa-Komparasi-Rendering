@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Lingkungan Python untuk analisis statistik dan laporan hasil uji.
+    "analysis/.venv/**",
+    "results/**",
+    ".lighthouseci/**",
   ]),
 ]);
 

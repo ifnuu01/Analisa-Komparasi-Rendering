@@ -1,26 +1,29 @@
 import Link from "next/link";
-import type { RenderMode } from "@/lib/types";
+import { RENDER_MODE_LABEL, type RenderMode } from "@/lib/types";
 
-type Props = { mode?: RenderMode };
-
-export function SiteHeader({ mode }: Props) {
-  const homeHref = mode ? `/${mode}` : "/";
+// Navbar sticky, ikut menampilkan mode yang sedang dibuka.
+export function SiteHeader({ mode }: { mode?: RenderMode }) {
   return (
-    <header className="border-b border-slate-200 bg-slate-50">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
-        <Link href={homeHref} className="font-bold tracking-tight text-slate-900">
-          Portal Informasi Publik
+    <header className="sticky top-0 z-10 border-b border-ink/80 bg-white">
+      <p className="bg-brand text-white">
+        <span className="mx-auto block max-w-6xl truncate px-4 py-2 text-xs sm:text-sm">
+          Analisis Komparasi Kinerja Rendering CSR, SSR, dan ISR Berbasis Next.js
+          {mode ? ` · Rute ini: ${RENDER_MODE_LABEL[mode]} (${mode.toUpperCase()})` : ""}
+        </span>
+      </p>
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
+        <div className="leading-tight">
+          <p className="text-sm font-bold uppercase tracking-wide text-ink sm:text-base">
+            Purwarupa Uji Rendering
+          </p>
+          <p className="text-xs text-muted">Sampel Eksperimen Skripsi</p>
+        </div>
+        <Link
+          href={`/${mode ?? "ssr"}`}
+          className="border-b-2 border-brand pb-0.5 text-sm font-medium text-ink"
+        >
+          Beranda
         </Link>
-        <nav className="flex items-center gap-3 text-sm">
-          {mode ? (
-            <span className="rounded bg-slate-200 px-2 py-1 font-mono text-xs uppercase text-slate-700">
-              {mode}
-            </span>
-          ) : null}
-          <Link href="/" className="rounded bg-slate-900 px-3 py-1.5 text-white">
-            Ganti Mode
-          </Link>
-        </nav>
       </div>
     </header>
   );

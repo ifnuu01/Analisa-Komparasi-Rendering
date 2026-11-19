@@ -1,12 +1,5 @@
-import { SiteFooter } from "@/components/SiteFooter";
-import { SiteHeader } from "@/components/SiteHeader";
+import { ModeShell } from "@/components/ModeShell";
 
 export default function Layout({ children }: LayoutProps<"/ssr">) {
-  return (
-    <>
-      <SiteHeader mode="ssr" />
-      <div className="flex-1">{children}</div>
-      <SiteFooter />
-    </>
-  );
+  return <ModeShell mode="ssr">{children}</ModeShell>;
 }

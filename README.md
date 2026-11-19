@@ -12,6 +12,7 @@ Satu proyek Next.js 16 (App Router) dengan tiga rute yang komponen antarmuka, ta
 | `/isr/[slug]` | Incremental Static Regeneration | `export const revalidate = 60` + `generateStaticParams` (10.000 halaman saat build), header `x-nextjs-cache` |
 | `/api/artikel/[slug]` | Route Handler untuk CSR | `force-dynamic`, `Cache-Control: no-store` |
 | `/`, `/csr`, `/ssr`, `/isr` | Beranda (bukan objek uji) | Dirender sama untuk ketiga mode |
+| `/kredit-foto` | Atribusi foto (bukan objek uji) | Halaman statis |
 
 `cacheComponents` **tidak** diaktifkan (sesuai Bab 3.4). Connection pool `pg` maksimal 10 koneksi.
 
@@ -19,11 +20,12 @@ Satu proyek Next.js 16 (App Router) dengan tiga rute yang komponen antarmuka, ta
 
 ```
 src/app/                 rute Next.js (csr, ssr, isr, api/artikel)
-src/components/          ArticleView (dipakai identik oleh 3 rute), ArticleSkeleton, HomeView
+src/components/          ArticleView (dipakai identik oleh 3 rute), ArticleSkeleton, HomePage, ModeShell
 src/lib/                 db.ts (pool pg), articles.ts (kueri JOIN), content.ts
 db/schema.sql            skema authors, categories, articles (Tabel 3.1, Gambar 3.2)
 scripts/seed.ts          10.060 baris data sintetis (@faker-js/faker, seed tetap)
-scripts/generate-images.ts  24 gambar artikel 1600x900 + 50 avatar (lokal, tanpa internet)
+scripts/fetch-images.ts  30 foto artikel dari Wikimedia Commons (3 per kategori), 1600x900, 150–450 KB
+scripts/generate-avatars.ts  50 avatar penulis 160x160 (sintetis, tanpa wajah orang sungguhan)
 docker-compose.yml       MODE DEV: PostgreSQL saja, tanpa batasan sumber daya
 docker-compose.bench.yml MODE BENCHMARK: app 1,5 vCPU/2,5 GB + db 0,5 vCPU/1,5 GB (total 2 vCPU/4 GB)
 Dockerfile               next build -> next start
@@ -153,10 +155,11 @@ Metrik sisi peladen yang diuji secara statistik diambil dari skenario **load**. 
 Hal-hal berikut adalah keputusan implementasi yang sebaiknya disebutkan atau diselaraskan di Bab III/IV:
 
 1. **Versi**: Next.js 16.4.6, React 19.3, node-postgres 8.23, @faker-js/faker 10.6, k6 2.3.0, **@lhci/cli 0.16.0** (naskah menyebut 0.15), PostgreSQL 16, Node.js 24.
-2. **Gambar**: `next/image` dengan optimasi bawaan (sharp, WebP), gambar disajikan lokal dari `/public/images` karena jaringan uji tanpa internet. Gambar unggulan memakai `preload` sebagai elemen LCP. Gambar sintetis dapat diganti foto asli dengan nama berkas dan dimensi yang sama.
+2. **Gambar**: 30 foto asli dari Wikimedia Commons (CC BY, CC BY-SA, domain publik), 3 foto per kategori, nama berkas `<kategori>-<n>.jpg`. Semua diseragamkan menjadi 1600×900 piksel (16:9), JPEG progresif, ukuran 150–450 KB (hasil aktual 162–437 KB). Berkas disimpan di repo dan disajikan lokal dari `/public/images` karena jaringan uji tanpa internet; `npm run images:fetch` hanya untuk menyiapkan ulang aset. `next/image` (sharp, WebP) mengoptimasi gambar, dan gambar unggulan memakai `preload` sebagai elemen LCP. Lighthouse memakai slug yang sama untuk ketiga rute, jadi elemen LCP-nya identik. Atribusi tercantum di `/kredit-foto` dan `src/lib/photo-credits.json`.
 3. **Satu gambar per artikel**: sesuai teks Bab 3.5 ("satu elemen berkas media gambar"). Gambar sisipan di wireframe Gambar 3.6 tidak dibuat.
 4. **Font sistem** (tanpa `next/font/google`) agar build tidak memerlukan internet dan tidak ada aset font tambahan.
 5. **Kerangka CSR** dirender peladen pada setiap permintaan (rute dinamis, tanpa kueri DB). Data artikel hanya diambil di peramban.
 6. **Uji Levene** memakai `center="mean"` (Levene klasik). **Uji Dunn** memakai koreksi Bonferroni (bisa diubah dengan `--p-adjust`).
 7. **ISR setelah restart**: halaman build yang berumur > 60 detik akan berstatus STALE pada akses pertama, lalu HIT setelah regenerasi. Proporsi HIT/STALE/MISS dilaporkan per putaran.
 8. Saat `next build`, pool koneksi dikecilkan menjadi 2 per worker agar total koneksi tidak melampaui `max_connections` PostgreSQL. Saat runtime tetap 10.
+9. **Tampilan**: tata letak tetap mengikuti wireframe Gambar 3.5 dan 3.6. Gaya visual (warna merah aksen, garis pemisah seksi, label kategori, ikon SVG inline) mengacu pada situs sekolah sebagai referensi desain. Tidak ada animasi, carousel, atau JavaScript tambahan; semua komponen statis (Bab 3.5).

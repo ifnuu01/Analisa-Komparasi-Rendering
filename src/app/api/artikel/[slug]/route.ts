@@ -1,10 +1,7 @@
 import { getArticleBySlug } from "@/lib/articles";
 
-/**
- * Route Handler untuk arsitektur CSR (Bab 2.3.1).
- * Setiap kunjungan /csr/[slug] memicu satu permintaan ke endpoint ini,
- * sehingga kueri basis data CSR terjadi di sini — tanpa cache.
- */
+// Endpoint data untuk /csr/[slug]. Kueri basis data versi CSR terjadi di sini,
+// tanpa cache (Bab 2.3.1).
 export const dynamic = "force-dynamic";
 
 export async function GET(_request: Request, ctx: RouteContext<"/api/artikel/[slug]">) {

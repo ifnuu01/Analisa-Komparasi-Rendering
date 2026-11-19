@@ -1,10 +1,7 @@
 import { Pool } from "pg";
 
-/**
- * Connection pool PostgreSQL bersama untuk seluruh rute.
- * Maksimal 10 koneksi sesuai nilai bawaan node-postgres (Bab 3.3),
- * untuk mencegah connection starvation saat uji beban konkurensi tinggi.
- */
+// Satu pool PostgreSQL untuk semua rute. Maksimal 10 koneksi, nilai bawaan
+// node-postgres (Bab 3.3).
 const globalForPool = globalThis as unknown as { pgPool?: Pool };
 
 function createPool(): Pool {
@@ -12,9 +9,8 @@ function createPool(): Pool {
   if (!connectionString) {
     throw new Error("DATABASE_URL belum diatur. Salin .env.example menjadi .env.");
   }
-  // Saat `next build`, banyak worker paralel membuat 10.000 halaman ISR;
-  // pool diperkecil agar total koneksi tidak melampaui max_connections
-  // PostgreSQL (100). Saat runtime (`next start`) tetap 10 koneksi.
+  // Saat build, 11 worker membuat halaman ISR bersamaan. Pool dikecilkan supaya
+  // total koneksi tidak melewati max_connections PostgreSQL (100).
   const isBuild = process.env.NEXT_PHASE === "phase-production-build";
   return new Pool({
     connectionString,
