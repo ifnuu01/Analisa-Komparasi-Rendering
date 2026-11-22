@@ -1,0 +1,30 @@
+{
+  "tag": "isr-load-r5",
+  "route": "isr",
+  "scenario": "load",
+  "run": 5,
+  "baseUrl": "http://192.168.10.1:3000",
+  "startedAt": 1795253870224,
+  "endedAt": 1795254171951,
+  "k6ExitCode": 0,
+  "containers": [
+    {
+      "name": "portal-bench-app",
+      "status": "running",
+      "oomKilled": false,
+      "restartCount": 0,
+      "exitCode": 0,
+      "cpuLimit": 1.5,
+      "memoryLimitMB": 2560
+    },
+    {
+      "name": "portal-bench-db",
+      "status": "running",
+      "oomKilled": false,
+      "restartCount": 0,
+      "exitCode": 0,
+      "cpuLimit": 0.5,
+      "memoryLimitMB": 1536
+    }
+  ]
+}

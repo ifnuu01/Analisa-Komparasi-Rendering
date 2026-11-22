@@ -1,0 +1,24 @@
+Spesifikasi perangkat uji (dicatat 21 November 2026, setelah uji selesai; perangkat tidak berubah selama uji)
+
+PELADEN (target, Ubuntu) - 192.168.10.1
+  Model    : ASUS TUF Gaming A15 FA506NF
+  CPU      : AMD Ryzen 5 7535HS (6 core / 12 thread)
+  RAM      : 14 GiB
+  OS       : Ubuntu 26.04.1 LTS, kernel 7.0.0-43-generic
+  Docker   : 29.9.3, Compose 5.7.1
+  Batas kontainer (cgroups): app 1,5 vCPU / 2,5 GB, db 0,5 vCPU / 1,5 GB (total 2 vCPU / 4 GB)
+  Mode daya saat uji : performance (dikembalikan ke balanced setelah uji)
+  LAN      : eno1, 1000 Mbps
+  Wi-Fi    : mati selama seluruh uji
+
+PENGUJI (Windows)  - 192.168.10.2
+  Model    : Lenovo 83AU
+  CPU      : AMD Ryzen 7 7735HS (8 core / 16 thread)
+  RAM      : 13,7 GB terbaca sistem
+  OS       : Windows 11 Home Single Language, build 26300
+  LAN      : adapter USB 3.0 ASIX AX88179, 1 Gbps full duplex
+  Wi-Fi    : mati saat Lighthouse; menyala saat k6
+  Alat     : lihat versi.txt (k6 2.4.0, Node 24.21.0, @lhci/cli 0.16.0 / Lighthouse 13.6.0, Chrome 157.0.8103.79)
+
+JARINGAN
+  Kabel LAN langsung (peer-to-peer, tanpa router), subnet 192.168.10.0/24 tanpa gateway, link 1 Gbps full duplex

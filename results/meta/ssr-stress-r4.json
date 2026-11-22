@@ -1,0 +1,30 @@
+{
+  "tag": "ssr-stress-r4",
+  "route": "ssr",
+  "scenario": "stress",
+  "run": 4,
+  "baseUrl": "http://192.168.10.1:3000",
+  "startedAt": 1795250478938,
+  "endedAt": 1795251081695,
+  "k6ExitCode": 0,
+  "containers": [
+    {
+      "name": "portal-bench-app",
+      "status": "running",
+      "oomKilled": false,
+      "restartCount": 0,
+      "exitCode": 0,
+      "cpuLimit": 1.5,
+      "memoryLimitMB": 2560
+    },
+    {
+      "name": "portal-bench-db",
+      "status": "running",
+      "oomKilled": false,
+      "restartCount": 0,
+      "exitCode": 0,
+      "cpuLimit": 0.5,
+      "memoryLimitMB": 1536
+    }
+  ]
+}

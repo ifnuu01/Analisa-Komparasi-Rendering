@@ -1,0 +1,8 @@
+tanggal       : 2026-11-21T13:16:08
+k6            : k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)
+node          : v24.21.0
+lhci          : 0.16.0
+chrome        : 157.0.8103.79
+docker server : 29.9.3
+image app     : 2026-11-21T13:13:27.703352715+08:00
+commit        : 3d03d36 update skripsian

@@ -1,0 +1,47 @@
+Catatan pelaksanaan uji resmi - 21 November 2026 (WITA)
+
+== PERSIAPAN PELADEN (laporan agent Ubuntu, sebelum uji) ==
+Kode           : commit 3d03d36 "update skripsian" di kedua laptop
+Image app      : dibangun ulang 2026-11-21 13:13:27 (image lama 15 Nov lebih tua dari kode)
+next build     : 10.008 halaman, /isr/[slug] sebagai SSG (10.000 artikel)
+Seed DB        : authors 50, categories 10, articles 10.000 (total 10.060 baris), seed faker 2026
+slugs.json     : identik dengan yang dipakai penguji (tidak berubah setelah seed)
+cgroups        : /portal-bench-app cpus=1500000000 mem=2684354560
+                 /portal-bench-db  cpus=500000000  mem=1610612736
+Kontainer lain : tidak ada yang berjalan; port 3000 hanya dipakai portal-bench-app
+Cek awal       : csr/ssr/isr/api = HTTP 200, x-nextjs-cache = HIT
+
+== KONDISI SELAMA UJI ==
+Mode daya peladen : performance (sebelumnya balanced; dikembalikan setelah uji)
+Suspend otomatis  : nonaktif di kedua laptop
+Wi-Fi peladen     : mati selama uji
+Wi-Fi penguji     : mati saat Lighthouse, menyala saat k6 (pembaruan otomatis dijeda)
+Kedua laptop tidak dipakai selama uji
+
+== JALANNYA UJI ==
+Lighthouse : 90/90 audit, 0 error (13:31-13:52)
+Smoke      : 3/3 rute error 0%, exit 0 (13:57-14:01)
+k6         : 30/30 putaran load+stress, semua exit 0, error 0%, timeout 0,
+             tidak ada OOMKilled, restartCount 0 (14:01-17:53)
+Pengulangan: tidak ada putaran yang diulang atau dibuang
+
+== TEMUAN YANG PERLU DIBAHAS DI BAB IV ==
+1. Throughput CSR menghitung 2 permintaan per kunjungan (dokumen + /api/artikel),
+   sehingga req/s CSR ~2x SSR/ISR. Keputusan penyajian masih terbuka:
+   (a) dijelaskan apa adanya, atau (b) tambah metrik per kunjungan di summarize-k6.mjs.
+   Data mentah k6 cukup untuk keduanya.
+2. Titik jenuh ISR (211-213 VU) = jendela 10 detik pertama stress test. Stress dimulai
+   setelah restart langsung di 200 VU, saat halaman ISR berstatus STALE, sehingga
+   regenerasi serentak membuat CPU app ~97%. Pada load test (naik bertahap ke 200 VU)
+   CPU app ISR maksimum hanya ~63-67% dengan P95 ~20 ms. Meski CPU penuh, P95 ISR tetap
+   terendah sampai 1.000 VU (~1,0-1,1 s vs CSR ~1,5 s, SSR ~1,8-2,0 s).
+3. Porsi HIT ISR: ~42% pada load, ~72% pada stress (revalidate 60 s vs interval kunjungan
+   ulang tiap halaman).
+4. Selisih LCP antar rute signifikan secara statistik tetapi kecil (~27 ms); ketiganya
+   kategori Baik. TBT tidak berbeda signifikan (p = 0,116).
+5. TBT lebih tinggi dari uji sampel (Linux) karena Lighthouse memperlambat CPU 4x relatif
+   terhadap CPU perangkat penguji; spesifikasi penguji perlu dicantumkan.
+6. Titik kegagalan tidak tercapai sampai 1.000 VU pada ketiga rute.
+
+== SARAN PENELITIAN LANJUTAN (belum diuji) ==
+Pengaruh nilai revalidate yang lebih panjang atau revalidasi on-demand terhadap beban CPU ISR.
