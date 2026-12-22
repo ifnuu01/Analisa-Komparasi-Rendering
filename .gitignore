@@ -51,3 +51,9 @@ __pycache__/
 # dokumen skripsi (berkas besar, tidak perlu di repo kode)
 *.docx
 ~$*
+
+# berkas agent/laporan lokal (tidak di-push)
+AGENTS.md
+CLAUDE.md
+/HASIL_UJI_SAMPEL_1_LAPTOP.md
+/results/log-k6-*.txt
