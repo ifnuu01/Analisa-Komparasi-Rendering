@@ -1,6 +1,6 @@
 Catatan pelaksanaan uji resmi - 21 November 2026 (WITA)
 
-== PERSIAPAN PELADEN (laporan agent Ubuntu, sebelum uji) ==
+== PERSIAPAN PELADEN (Ubuntu, sebelum uji) ==
 Kode           : commit 3d03d36 "update skripsian" di kedua laptop
 Image app      : dibangun ulang 2026-11-21 13:13:27 (image lama 15 Nov lebih tua dari kode)
 next build     : 10.008 halaman, /isr/[slug] sebagai SSG (10.000 artikel)

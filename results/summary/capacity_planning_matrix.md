@@ -1,6 +1,6 @@
 # Draf Matriks Perencanaan Kapasitas (Capacity Planning Matrix)
 
-Dihasilkan otomatis dari data pengujian. Kolom rekomendasi diisi peneliti berdasarkan analisis.
+Draf matriks dari data pengujian. Kolom rekomendasi diisi sendiri berdasarkan analisis.
 
 | Aspek | CSR | SSR | ISR |
 |---|---|---|---|

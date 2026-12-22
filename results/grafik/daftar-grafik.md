@@ -2,8 +2,8 @@
 
 PNG 300 dpi, lebar ±16 cm, label berbahasa Indonesia. Rute dibedakan oleh warna dan juga bentuk penanda (CSR ●, SSR ■, ISR ▲), jenis garis (CSR utuh, SSR putus-putus, ISR titik-titik), serta arsiran batang (CSR polos, SSR garis miring, ISR titik), sehingga tetap terbaca jika dicetak hitam-putih.
 
-Kolom **Saran**: **Utama** = langsung menjawab rumusan masalah, sebaiknya masuk Bab IV. **Pendukung** = menjelaskan penyebab atau memperkuat pembahasan. **Lampiran** = pelengkap, cocok untuk lampiran.
-Keputusan akhir tetap di peneliti. Nomor "Gambar 4.x" disesuaikan dengan naskah.
+Kolom **Saran**: Utama = langsung menjawab rumusan masalah (Bab IV). Pendukung = menjelaskan penyebab atau memperkuat pembahasan. Lampiran = pelengkap.
+Nomor "Gambar 4.x" menyesuaikan naskah.
 
 Buat ulang semua grafik:
 ```
@@ -96,7 +96,7 @@ Hanya ISR yang punya status cache. Header `x-nextjs-cache` hanya dikirim halaman
 
 ---
 
-## Catatan penting untuk pembahasan
+## Catatan untuk pembahasan
 
 1. **Throughput pada load test bukan ukuran kapasitas.** k6 memakai model VU tertutup dengan jeda 1 detik: setiap VU baru meminta lagi setelah respons diterima + 1 detik. Akibatnya kunjungan/detik ≈ VU ÷ (1 detik + latensi), sehingga ketiga rute hampir sama (115–124 kunjungan/detik) dan selisihnya hanya mencerminkan latensi. Perbedaan kapasitas lebih tepat dibaca dari stress test (grafik 26, 32) dan titik jenuh (11).
 2. **Titik jenuh ISR (211 VU) adalah jendela pertama stress test.** Stress dimulai setelah restart langsung di 200 VU, saat halaman ISR berstatus STALE, sehingga regenerasi serentak membuat CPU ±97%. Saat dinaikkan bertahap (grafik 07), CPU ISR di 200 VU hanya ±65%. Walau CPU penuh, ISR tetap tercepat sampai 1.000 VU (grafik 04).
