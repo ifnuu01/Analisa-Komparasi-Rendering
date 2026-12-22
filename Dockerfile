@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# Image produksi aplikasi Next.js: `next build` lalu `next start` (Bab 3.4).
+# Image produksi aplikasi Next.js: `next build` lalu `next start`.
 FROM node:24-bookworm-slim AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./

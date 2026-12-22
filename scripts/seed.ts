@@ -1,5 +1,5 @@
 // Mengisi 10.060 baris data sintetis (50 penulis, 10 kategori, 10.000 artikel)
-// dengan faker ber-seed tetap, jadi hasilnya selalu sama (Bab 3.2). Daftar slug
+// dengan faker ber-seed tetap, jadi hasilnya selalu sama. Daftar slug
 // juga ditulis ke load-test/k6/slugs.json untuk k6.
 //
 // Pemakaian: npm run db:seed

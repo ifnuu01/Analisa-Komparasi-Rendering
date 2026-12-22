@@ -1,5 +1,5 @@
 /**
- * Skrip uji beban Grafana k6 (Bab 3.6, Tabel 3.2).
+ * Skrip uji beban Grafana k6.
  *
  * Variabel lingkungan:
  *   ROUTE     csr | ssr | isr                (wajib)
@@ -28,23 +28,23 @@ const ROUTE = (__ENV.ROUTE || "").toLowerCase();
 const SCENARIO = (__ENV.SCENARIO || "smoke").toLowerCase();
 const BASE_URL = (__ENV.BASE_URL || "http://192.168.10.1:3000").replace(/\/$/, "");
 const SEED = Number(__ENV.SEED || 2026);
-const REQUEST_TIMEOUT = "60s"; // batas kegagalan sistem (Tabel 3.3)
+const REQUEST_TIMEOUT = "60s"; // batas kegagalan sistem
 
 if (!["csr", "ssr", "isr"].includes(ROUTE)) {
   throw new Error("ROUTE wajib diisi: csr | ssr | isr");
 }
 
 const SCENARIOS = {
-  // 10 VUs selama 1 menit — memastikan skrip & sistem berjalan normal
+  // 10 VUs selama 1 menit: memastikan skrip & sistem berjalan normal
   smoke: { executor: "constant-vus", vus: 10, duration: "1m" },
-  // 50 → 200 VUs selama 5 menit — lalu lintas harian normal
+  // 50 → 200 VUs selama 5 menit: lalu lintas harian normal
   load: {
     executor: "ramping-vus",
     startVUs: 50,
     stages: [{ duration: "5m", target: 200 }],
     gracefulRampDown: "30s",
   },
-  // 200 → 1.000 VUs selama 10 menit — mencari titik jenuh & titik kegagalan
+  // 200 → 1.000 VUs selama 10 menit: mencari titik jenuh & titik kegagalan
   stress: {
     executor: "ramping-vus",
     startVUs: 200,
@@ -72,7 +72,7 @@ export const options = {
 
 const slugs = new SharedArray("slugs", () => JSON.parse(open("./slugs.json")));
 
-// PRNG mulberry32 — di-seed per VU sehingga urutan slug setiap VU
+// PRNG mulberry32: di-seed per VU sehingga urutan slug setiap VU
 // identik antar rute dan antar pengulangan.
 function mulberry32(seed) {
   let a = seed >>> 0;

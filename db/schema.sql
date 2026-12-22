@@ -1,4 +1,4 @@
--- Skema basis data pengujian (Tabel 3.1 & Gambar 3.2)
+-- Skema basis data pengujian
 -- Relasi one-to-many: authors 1..N articles, categories 1..N articles.
 
 DROP TABLE IF EXISTS articles;

@@ -4,7 +4,7 @@ import { getArticleBySlug } from "@/lib/articles";
 
 // SSR: HTML dibuat ulang di peladen pada tiap permintaan, tanpa cache.
 // Sengaja tanpa loading.tsx/Suspense supaya respons dikirim utuh setelah
-// kueri selesai, jadi TTFB tidak terpengaruh streaming (Bab 3.4).
+// kueri selesai, jadi TTFB tidak terpengaruh streaming.
 export const dynamic = "force-dynamic";
 
 export default async function SsrArticlePage({ params }: PageProps<"/ssr/[slug]">) {

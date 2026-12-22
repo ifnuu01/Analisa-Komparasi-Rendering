@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Orkestrator SATU putaran uji sisi peladen (Gambar 3.4, fase sisi peladen):
+ * Orkestrator SATU putaran uji sisi peladen:
  *   1. restart kontainer app & db           (kecuali --no-restart)
  *   2. tunggu aplikasi siap + warm-up rute
  *   3. rekam `docker stats` (CPU & memori tiap kontainer) di latar belakang

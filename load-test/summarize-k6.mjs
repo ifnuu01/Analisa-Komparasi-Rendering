@@ -4,7 +4,7 @@
  *   results/summary/server_runs.csv          satu baris per putaran (untuk uji statistik)
  *   results/summary/windows/<tag>.csv        deret waktu per jendela 10 detik (untuk grafik)
  *
- * Kriteria titik jenuh & titik kegagalan mengikuti Tabel 3.3:
+ * Kriteria titik jenuh & titik kegagalan:
  *   SATURASI  (pertama kali salah satu terpenuhi dalam satu jendela):
  *     - P95 latensi  > 2.000 ms
  *     - error rate   > 0 % (HTTP 5xx, timeout, koneksi ditolak)

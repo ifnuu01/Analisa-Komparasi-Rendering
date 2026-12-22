@@ -1,5 +1,5 @@
 # ================================================================
-# MODE BENCHMARK — lingkungan uji sesuai Bab 3.4 (Gambar 3.3).
+# MODE BENCHMARK: lingkungan uji.
 # Total batas cgroups = 2 vCPU & 4 GB RAM:
 #   - app (Next.js, next build + next start) : 1,5 vCPU & 2,5 GB
 #   - db  (PostgreSQL 16)                    : 0,5 vCPU & 1,5 GB

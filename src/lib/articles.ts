@@ -4,7 +4,7 @@ import type { ArticleDetail, ArticleSummary, CategoryWithCount } from "./types";
 
 // Kueri detail artikel, sama persis untuk ketiga rute. CSR memanggilnya dari
 // /api/artikel/[slug], SSR pada tiap permintaan, ISR saat build dan regenerasi.
-// Cari lewat indeks unik slug, lalu JOIN ke authors dan categories (Bab 3.3).
+// Cari lewat indeks unik slug, lalu JOIN ke authors dan categories.
 const ARTICLE_DETAIL_SQL = `
   SELECT
     a.article_id,

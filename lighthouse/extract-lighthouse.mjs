@@ -2,7 +2,7 @@
 /**
  * Ekstraksi metrik dari laporan JSON Lighthouse CI menjadi
  * results/summary/lighthouse_runs.csv (satu baris per iterasi), lalu
- * menampilkan median per rute (penyajian deskriptif, Bab 3.6).
+ * menampilkan median per rute (penyajian deskriptif).
  *
  * Metrik: LCP, CLS, TBT (proksi laboratorium INP), TTFB (audit
  * server-response-time), serta FCP, Speed Index, dan skor performa.

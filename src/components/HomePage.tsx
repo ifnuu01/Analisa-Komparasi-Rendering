@@ -18,7 +18,7 @@ function ReadMore({ href }: { href: string }) {
   );
 }
 
-// Beranda (Gambar 3.5). Hanya untuk navigasi, bukan objek uji. Isinya sama
+// Beranda. Hanya untuk navigasi, bukan objek uji. Isinya sama
 // untuk ketiga mode, yang beda cuma tujuan tautannya.
 export async function HomePage({ mode }: { mode: RenderMode }) {
   const [articles, categories] = await Promise.all([

@@ -7,7 +7,7 @@ import { ChevronRightIcon } from "./Icons";
 
 type Props = { article: ArticleDetail; mode: RenderMode };
 
-// Halaman Detail Artikel (Gambar 3.6). Dipakai /csr, /ssr, dan /isr tanpa
+// Halaman Detail Artikel. Dipakai /csr, /ssr, dan /isr tanpa
 // perbedaan, jadi selisih metrik hanya datang dari cara perenderannya.
 // Tidak memakai hook supaya bisa dirender di server maupun klien.
 export function ArticleView({ article, mode }: Props) {

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fase sisi klien (Bab 3.6): audit Google Lighthouse CI pada Halaman Detail
+ * Fase sisi klien: audit Google Lighthouse CI pada Halaman Detail
  * Artikel saat peladen idle, n = 30 iterasi per rute.
  *
  * Konfigurasi Lighthouse = bawaan (preset perangkat seluler, simulated

@@ -1,5 +1,5 @@
 # ================================================================
-# MODE DEVELOPMENT — hanya PostgreSQL, TANPA batasan sumber daya.
+# MODE DEVELOPMENT: hanya PostgreSQL, TANPA batasan sumber daya.
 # Aplikasi Next.js dijalankan langsung di laptop: `npm run dev`.
 #
 #   docker compose up -d        # nyalakan database

@@ -1,5 +1,5 @@
 """
-Analisis statistik komparasi CSR, SSR, dan ISR (Subbab 3.6, Tabel 3.4).
+Analisis statistik komparasi CSR, SSR, dan ISR.
 
 Alur per metrik:
   1. Statistik deskriptif (median sebagai ringkasan utama).

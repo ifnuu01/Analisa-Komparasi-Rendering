@@ -1,7 +1,7 @@
 import { Pool } from "pg";
 
 // Satu pool PostgreSQL untuk semua rute. Maksimal 10 koneksi, nilai bawaan
-// node-postgres (Bab 3.3).
+// node-postgres.
 const globalForPool = globalThis as unknown as { pgPool?: Pool };
 
 function createPool(): Pool {
