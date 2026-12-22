@@ -1,0 +1,392 @@
+[
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_23.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_23.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_38.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_38.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_51.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_38_51.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_05.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_05.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_19.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_19.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_33.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_33.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_46.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_39_46.report.json",
+    "summary": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_00.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_00.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_14.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_14.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_28.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_28.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_42.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_42.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_55.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_40_55.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_09.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_09.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_23.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_23.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_36.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_36.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_50.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_41_50.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_04.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_04.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_17.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_17.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_31.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_31.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_45.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_45.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_59.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_42_59.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_12.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_12.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_26.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_26.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_40.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_40.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_53.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_43_53.report.json",
+    "summary": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_07.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_07.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_21.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_21.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_48.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_48.report.json",
+    "summary": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_45_02.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_45_02.report.json",
+    "summary": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  },
+  {
+    "url": "http://192.168.10.1:3000/ssr/dpmptsp-targetkan-perbaikan-jalan-lingkungan-di-sambutan-1",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_34.report.html",
+    "jsonPath": "C:\\Users\\rivol\\Kantor\\Skripsi\\results\\lighthouse\\ssr\\192_168_10_1-ssr_dpmptsp_targetkan_perbaikan_jalan_lingkungan_di_sambutan_1-2026_11_21_05_44_34.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 0.78,
+      "seo": 1,
+      "agentic-browsing": 1
+    }
+  }
+]

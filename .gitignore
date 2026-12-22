@@ -43,7 +43,7 @@ next-env.d.ts
 
 # hasil pengujian & artefak alat ukur (ringkasan, grafik, meta, & log ringan tetap dilacak)
 /results/k6/*.csv.gz
-/results/lighthouse/
+# /results/lighthouse/
 /.lighthouseci/
 /analysis/.venv/
 __pycache__/
